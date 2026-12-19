@@ -10,7 +10,7 @@ dependencies {
     implementation "net.fabricmc:fabric-loader:${project.loader_version}"
     implementation "net.fabricmc.fabric-api:fabric-api:${project.fabric_version}"
     // Compile-only, never bundled: TrashSlot, which this mod tidies up after.
-    compileOnly files("libs/trashslot-fabric-26.4-26.4.0.1.jar")
+    compileOnly files("libs/trashslot-fabric-26.4-26.4.0.1.jar", "libs/sort_it_out-fabric-1.5.1+26.4.x.jar")
 }
 processResources {
     inputs.property "version", project.version
